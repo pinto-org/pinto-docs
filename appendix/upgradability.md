@@ -21,10 +21,10 @@ Pinto does not have governance. While Pinto is the first Beanstalk fork, additio
 **The PCM will only make changes to Pinto that:**
 
 * Fix bugs or security vulnerabilities (including dewhitelisting an LP token for which the non-Pinto asset has collapsed);
-* Change parameters until 2 weeks after the first time the Pinto supply reaches 500M (_e.g._, Target Seasons to Catch Up, Pod Rate and L2SR thresholds, Deposit Whitelist, optimal LP PDV distribution, etc.);
-* Mint Pinto to fund a bug bounty program according to the schedule [outlined below](upgradability.md#bug-bounty-mint-schedule);
-* Add a [Shipping Route](../farm/sun.md#shipping-routes) that pays back old Beanstalk holders after the Pinto supply reaches 1 billion ([see details here](old-beanstalk-holders.md)); or
-* Implement a [Fork Migration System](upgradability.md#fork-migration-system).
+* Change parameters until 2 weeks after the first time the Pinto supply reaches 500M (*e.g.*, Target Seasons to Catch Up, Pod Rate and L2SR thresholds, Deposit Whitelist, optimal LP PDV distribution, etc.);
+* Mint Pinto to fund a bug bounty program according to the schedule [outlined below](#bug-bounty-mint-schedule);
+* Add a [Shipping Route](../responding-to-state/minting.md#shipping-routes) that pays back old Beanstalk holders after the Pinto supply reaches 1 billion ([see details here](beanstalk-obligations/README.md)); or
+* Implement a [Fork Migration System](#fork-migration-system).
 
 ### **Bug Bounty Mint Schedule**
 
@@ -41,7 +41,9 @@ The PCM will fund a bug bounty program by minting Pinto according to the followi
 
 The details of the bug bounty program are at the discretion of the PCM. The PCM has the ability to select a separate committee to operate the bug bounty program on its behalf.
 
-The Pinto Immunefi Committee Multisig (PICM) that custodies the Pinto for bug bounties is address [0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f](https://basescan.org/address/0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f?__cf_chl_tk=3FQQwh3N6Ak_fWpNN4WVSieEEGi71OoHdiGAdXAtlKI-1734812745-1.0.1.1-YqRF.sGFA9gCyDmoVfq36wjGWHGHtT2QUUjkvrRHw7M) on Base:
+The bug bounty program is on [Sherlock](https://app.sherlock.xyz/bug-bounties/d4266938-3218-4e50-bde6-767df7681510).
+
+**Historical record.** Pinto previously ran its bug bounty program on Immunefi. The Pinto Immunefi Committee Multisig (PICM) held the Pinto for that program at address [0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f](https://basescan.org/address/0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f) on Base:
 
 {% embed url="https://app.safe.global/transactions/queue?safe=base:0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f" %}
 
@@ -68,7 +70,7 @@ While this solution likely creates more overhead for developers to support backw
 
 #### Problem
 
-_Counting Votes_
+*Counting Votes*
 
 It is unclear how to count votes in the fairest way possible. Because of the ability to use infinite addresses, without a unique identity system there is no way to ensure that each participant only votes once.
 
@@ -76,7 +78,7 @@ Therefore, the only viable option for voting in smart contract-based governance 
 
 There do not seem to be constructions of on-chain voting systems that are battle-tested with significant value in them, and the primary problem with a DAO-based system is that it allows the majority to force changes (or a lack of changes) on the minority.
 
-_Forks_
+*Forks*
 
 As is stands, there is significant friction involved in migrating assets from one Pinto deployment to another version of Pinto. Without a standard interface and system for migrations between forks, any Destination Pinto that would like to accept migrations would have to implement a bespoke solution based on approving the Destination Pinto to spend Farmer's Source Pinto assets.
 

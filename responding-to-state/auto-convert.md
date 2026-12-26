@@ -1,0 +1,11 @@
+# Auto Convert
+
+*This is a concise spec of Auto Convert. For a deep dive into Auto Convert’s design and mechanics, see* [*Auto Convert: Forced Conversions When Incentives Fail*](../pinto-mechanics/silo-the-perfect-complement-to-credit/auto-convert-forced-conversions-when-incentives-fail.md)*.*
+
+The Pinto protocol Converts eligible [LP](../resources/glossary.md#lp-token) [Deposits](../resources/glossary.md#deposit) into Pinto Deposits when voluntary [Converts Up](../pinto-mechanics/silo-the-perfect-complement-to-credit/converts-changing-price-from-within.md#lp-pinto-convert-i.e.-convert-up) have been insufficient to return the price to $1. Each Convert removes Pinto from the underlying [Well](../resources/glossary.md#well), thereby raising its price.
+
+At the beginning of a [Season](../resources/glossary.md#season), if the measured Pinto price is below $1 and the required data are valid, the protocol compares average hourly net trading outflow over a rolling window of at least 24 hours with the [Chill Factor Counter Limit](../resources/glossary.md#chill-factor-counter-limit). The [Chill Factor](../resources/glossary.md#chill-factor) rises by one if outflow is at or below that limit and falls by one otherwise, to a minimum of zero. An [Auto Convert Cycle](../resources/glossary.md#auto-convert-cycle) begins when the Chill Factor reaches the [Chill Factor Threshold](../resources/glossary.md#chill-factor-threshold) for the [current state of the protocol](classifying-state.md).
+
+At each eligible [Sunrise](../resources/glossary.md#sunrise) during an Auto Convert Cycle, the protocol calculates how much LP to Convert, starting with the Wells where Pinto is cheapest. The size of each price step is set when the Auto Convert Cycle starts or resets, based on the [target number of Seasons](../resources/glossary.md#time-to-peg-seasons-to-peg) to reach $1.
+
+Converts pause when average hourly net trading outflow exceeds three times the Chill Factor Counter Limit. A price drop of at least 5% from the Cycle’s reference price [resets the Cycle](../pinto-mechanics/silo-the-perfect-complement-to-credit/auto-convert-forced-conversions-when-incentives-fail.md#pauses-and-resets) and pauses Converts until the 24th Sunrise after the reset. The Auto Convert Cycle ends upon the first Sunrise in which Pinto is [minted for target maintenance](minting.md).

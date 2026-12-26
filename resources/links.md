@@ -13,5 +13,5 @@
 * [Pinto Seasons Bot Telegram](https://t.me/pintoseasons)
 * [Pinto Dune](https://dune.com/pintomoney/pinto)
 * [Pinto Exchange Website](https://pinto.exchange)
-* [Pinto Exchange Docs](https://docs.pinto.exchange/resources/links)
-* [Pinto Exchange Links](https://docs.pinto.exchange/resources/link)
+* [Pinto Exchange Docs](https://pinto-exchange.gitbook.io/exchange)
+* [Pinto Exchange Links](https://pinto-exchange.gitbook.io/exchange/resources/links)
