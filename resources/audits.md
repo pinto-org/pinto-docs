@@ -1,12 +1,10 @@
 # Audits
 
+<figure><img src="../.gitbook/assets/group-2.png" alt=""><figcaption></figcaption></figure>
 
+Pinto and its predecessor, Beanstalk, have undergone protocol and feature audits. Each report covers the code and dates specified by its authors. See the reports below and check Sherlock for current bounty scope, rewards and submission instructions.
 
-<figure><img src="../.gitbook/assets/Group 2.png" alt=""><figcaption></figcaption></figure>
-
-To date, the Pinto ecosystem and its predecessor Beanstalk have undergone 20 audits. These audits include both full-protocol and audits of specific features. Additionally, the Pinto ecosystem is secured by a bug bounty program through Sherlock with rewards up to 5,000 USDC.
-
-{% embed url="https://audits.sherlock.xyz/bug-bounties/221" %}
+[Pinto bug bounty on Sherlock](https://audits.sherlock.xyz/bug-bounties/221)
 
 ## Inherited Security
 
@@ -16,7 +14,7 @@ Pinto was forked from Beanstalk after BIP-50 was deployed. From this, Pinto inhe
 
 ## Improvements Beyond Beanstalk
 
-Pinto implemented minor changes on top of Beanstalk, as well as several incremental upgrades since launch:
+The list below covers PI-0 through PI-9. See [Pinto Improvements](https://pinto.money/pi/) for all releases, including PI-17 and PI-18. The scope of each audit is listed separately.
 
 * [PI-0: Update Pump Parameters](https://github.com/pinto-org/protocol/pull/1) (November 19, 2024)
 * [PI-1: Convert Newly Earned Pinto and Misc. Bug Fixes](https://github.com/pinto-org/protocol/pull/2) (November 26, 2024)
@@ -31,8 +29,8 @@ Pinto implemented minor changes on top of Beanstalk, as well as several incremen
 
 Helper functions added in PI-8 were audited by [Egis](https://www.egissec.com/) (report [here](https://arweave.net/W7cfGzLVsTAEb65AR4wYfFLOl5Nm3EMy0Sg3Dk7C7e0)).
 
-[Cantina](https://cantina.xyz/welcome) has audited up to PI-8 since deployment (report [here](https://cantina.xyz/portfolio/f4a10034-7f7b-4c50-b33d-a7ac75b7eaef)).
+[Cantina](https://cantina.xyz/welcome) has audited up to PI-8 since deployment ([published report](https://cantina.xyz/portfolio/f4a10034-7f7b-4c50-b33d-a7ac75b7eaef)).
 
 ***
 
-[sPinto](../spinto/) is an extension of Pinto built entirely external to the protocol contracts. sPinto was audited by both Egis and Cantina before launch. The audit reports can be referenced [here](https://github.com/Egis-Security/audits/blob/main/reports/SiloedPinto.pdf) and [here](https://cantina.xyz/portfolio/c7410678-05f5-4dc3-bdbd-976d11738bcd).
+[sPinto](how-to-guides/spinto/README.md) is an extension of Pinto built entirely external to the protocol contracts. sPinto was audited by both Egis and Cantina before launch. The audit reports can be referenced [here](https://github.com/Egis-Security/audits/blob/main/reports/SiloedPinto.pdf) and [here](https://cantina.xyz/portfolio/c7410678-05f5-4dc3-bdbd-976d11738bcd).
