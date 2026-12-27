@@ -7,7 +7,6 @@
 * [Pinto Discord](https://pinto.money/discord)
 * [Pinto Discord (Everything)](https://discord.com/channels/1308123512216748105/1395203589588385894)
 * [Pinto X](https://x.com/pintodotmoney)
-* [Pinto Bot X](https://x.com/pintoseasons)
 * [Pinto Medium](https://medium.com/@pintodotmoney)
 * [Pinto Announcements Telegram](https://t.me/pintoannouncements)
 * [Pinto Seasons Bot Telegram](https://t.me/pintoseasons)
