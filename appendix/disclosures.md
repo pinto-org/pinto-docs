@@ -76,7 +76,7 @@ Ethereum is the largest smart contract blockchain by market capitalization, tota
 
 #### **9. A VULNERABILITY IN PINTO EXCHANGE OR ITS COMPONENTS COULD RESULT IN A LOSS OF FUNDS. PINTO ASSUMES THE SECURITY OF PINTO EXCHANGE AND ITS CORRESPONDING COMPONENTS.** <a href="#pinto-exchange-risk" id="pinto-exchange-risk"></a>
 
-Pinto trade in Wells on the [Pinto Exchange](https://pinto.exchange/). Well LP tokens are whitelisted in the Silo and used by the protocol to determine how many Pinto and/or Soil to mint. Pinto Exchange and the corresponding components that Pinto uses (the Constant Product 2 Well Function, the Stable 2 Well Function, the Well Implementation, Multi Flow, etc.) were [audited](https://pinto-exchange.gitbook.io/exchange/resources/audits) (as [Basin](https://basin.exchange/)). There is no guarantee that Pinto Exchange or its components are secure. Pinto assumes the security of Pinto Exchange and its corresponding components.
+Pinto trade in Wells on the [Pinto Exchange](https://pinto.exchange/). Well LP tokens are whitelisted in the Silo and used by the protocol to determine how many Pinto and/or Soil to mint. The [Basin audits](https://pinto-exchange.gitbook.io/exchange/resources/audits) covered earlier versions of the exchange components. They do not cover the fee-enabled Wells, fee settings or PINTO:USDC Stable 2 Well Function introduced in [PI-17](../pinto-improvements/pi-17.md), or the PINTO:USDC Pump introduced in [PI-18](../pinto-improvements/pi-18.md). There is no guarantee that Pinto Exchange or its components are secure. Pinto assumes the security of Pinto Exchange and its corresponding components.
 
 More information:
 
@@ -125,9 +125,9 @@ More information:
 
 * [Pinto on GitHub](https://github.com/pinto-org/protocol)
 
-#### **16. PINTO IS AUDITED BUT AUDITS CANNOT GUARANTEE SECURITY. IT IS ANTICIPATED THAT FUTURE CODE WILL NOT BE AUDITED BEFORE BEING COMMITTED.** <a href="#audit-risk" id="audit-risk"></a>
+#### **16. AUDITS COVER SPECIFIC VERSIONS AND CANNOT GUARANTEE SECURITY. IT IS ANTICIPATED THAT FUTURE CODE WILL NOT BE AUDITED BEFORE BEING COMMITTED.** <a href="#audit-risk" id="audit-risk"></a>
 
-Security is paramount to Pinto's success. The version of Pinto currently deployed on Base is heavily audited (via [Beanstalk](https://docs.bean.money/almanac/protocol/audits)), but there is no guarantee that Pinto is secure.
+The [published audits](../resources/audits.md#audit-coverage) cover specific versions of Beanstalk, Pinto and sPinto. As of December 26, 2026, no public audit report covers PI-9 through PI-18 as deployed or sPinto 1.1.0. An audit cannot guarantee that Pinto is secure.
 
 In the future, it is anticipated that the code will be upgraded per the [Upgradability documentation](upgradability.md). There is always additional risk associated with implementing any new code.
 
