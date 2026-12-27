@@ -98,7 +98,7 @@ Based on this ratio of the number of Sown Pinto over the prior two Seasons, or D
 * If 95% ≤ Delta Demand < 105%, demand for Soil is steady.
 * If 105% ≤ Delta Demand, demand for Soil is increasing.
 
-However, when Pinto is Sown in all Soil in a Season (defined as the lower of 50 Soil or  <5% Soil remaining), the Delta Demand ratio is not used. Instead, the protocol checks the following conditions to determine the current demand for Soil:
+Pinto considers all Soil Sown when the remaining Soil is at or below the lesser of 50 Soil and 10% of the initial Soil for that Season. In this case, Pinto uses the following conditions in place of the Delta Demand ratio to determine demand for Soil.
 
 * After a Season in which not all Soil was Sown, if all Soil was Sown in the previous Season, demand for Soil is increasing.
 * When all Soil is Sown in consecutive Seasons, the difference in time it takes for all Soil to be Sown over the previous two Seasons (where $$s\_{t-2}$$ and $$s\_{t-1}$$ are the times in which all but Soil was Sown in Seasons $$t-2$$ and $$t-1$$, respectively) can provide a more accurate measurement:
