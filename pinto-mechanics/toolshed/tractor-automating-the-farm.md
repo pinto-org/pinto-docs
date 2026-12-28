@@ -28,7 +28,15 @@ Prior to the implementation of the Soil order book, the Maximum Temperature, the
 
 ### **Tractors Everywhere**
 
-PI-18 added seven Blueprints for Convert Up, Sow and Mow–Plant–Harvest. Two timestamp-based Sow Blueprints let Farmers specify a delay in seconds after Sunrise. Existing orders keep the Blueprint they were signed for. Sign a new order to use updated behavior. If you intend to replace an order, check whether the old one also needs to be cancelled. [See PI-18](https://pinto.money/pi/18/).
+PI-18 added [seven Blueprints](https://pinto.money/pi/18/#contract-changes-tractor-deployments) for Convert Up, Sow and Mow–Plant–Harvest. Two timestamp-based Sow Blueprints let Farmers specify a delay in seconds after Sunrise.
+
+[PI-19](../../pinto-improvements/pi-19.md) removed approval for eight older Blueprints. An order using one of them can still appear open, but operators can no longer fill it. Your Deposits and previous fills are unchanged. If your order uses one of the seven [PI-18 Blueprints](https://pinto.money/pi/18/#contract-changes-tractor-deployments), you do not need to replace it.
+
+**How to check an order**
+
+1. For Sow and Convert Up orders, go to [Overview](https://pinto.money/overview) and open **My Tractor Orders**. Select the order and choose **View Blueprint and Requisition**. In **Encoded Farm Data**, look for a contract address and its matching function selector from the [PI-19 table](../../pinto-improvements/pi-19.md#other-contract-parameter-changes). Omit the leading `0x` when searching. Several versions share a selector.
+2. Check previous fills in **Execution History** when available. If you want to replace an affected order, cancel the old order first. This prevents it from filling alongside the replacement if the old Blueprint is approved again.
+3. Once cancellation is confirmed, review the terms and sign a new order using a current Blueprint. For example, if 300 Pinto have already been Sown under an order for 1,000 Pinto, the replacement order should cover the remaining 700 Pinto.
 
 #### Mow, Plant and Harvest
 

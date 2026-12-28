@@ -21,3 +21,4 @@ Pinto Improvements document changes to the protocol.
 * [PI-16: One-Time Pinto Mint for the Auto Convert Audit](pi-16.md)
 * [PI-17: Auto Convert, Seed Policy, Well Fees and Qualified Redemption](pi-17.md)
 * [PI-18: Convert Capacity, Well Oracles and Silo Accounting](pi-18.md)
+* [PI-19: Revoke Approval for Eight Tractor Blueprints](pi-19.md)
