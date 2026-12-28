@@ -41,7 +41,7 @@ The PCM will fund a bug bounty program by minting Pinto according to the followi
 
 The details of the bug bounty program are at the discretion of the PCM. The PCM has the ability to select a separate committee to operate the bug bounty program on its behalf.
 
-The bug bounty program is on [Sherlock](https://app.sherlock.xyz/bug-bounties/d4266938-3218-4e50-bde6-767df7681510).
+The current bug bounty program is on [Sherlock](https://app.sherlock.xyz/bug-bounties/d4266938-3218-4e50-bde6-767df7681510).
 
 **Historical record.** Pinto previously ran its bug bounty program on Immunefi. The Pinto Immunefi Committee Multisig (PICM) held the Pinto for that program at address [0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f](https://basescan.org/address/0xA8d8BD1745bA40D8B673f690c26BeB9440372b8f) on Base:
 

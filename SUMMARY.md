@@ -74,6 +74,7 @@
 * [PI-16: One-Time Pinto Mint for the Auto Convert Audit](pinto-improvements/pi-16.md)
 * [PI-17: Auto Convert, Seed Policy, Well Fees and Qualified Redemption](pinto-improvements/pi-17.md)
 * [PI-18: Convert Capacity, Well Oracles and Silo Accounting](pinto-improvements/pi-18.md)
+* [PI-19: Revoke Approval for Eight Tractor Blueprints](pinto-improvements/pi-19.md)
 * [Pinto Improvements](pinto-improvements/pinto-improvements.md)
 
 ## Appendix <a href="#appendix" id="appendix"></a>
