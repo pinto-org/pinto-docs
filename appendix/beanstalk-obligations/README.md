@@ -46,7 +46,7 @@ Repayment depends on continued protocol growth and minting. See [Disclosures](..
 
 ### Contract Accounts
 
-Some Beanstalk holders were contract accounts (such as multisig wallets or DeFi protocols) that may not exist at the same address on Base. Assets belonging to these accounts are held in a Contract Payback Distributor that supports multiple claiming methods.
+Some Beanstalk holders used contract accounts, including multisig wallets. **Please wait before attempting a contract-account claim.** The listed Ethereum messenger points to a different Base address from the distributor. See [Contract Accounts](contract-accounts.md) for the current status.
 
 ### Contracts
 
