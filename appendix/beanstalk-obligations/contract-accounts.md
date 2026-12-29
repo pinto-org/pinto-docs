@@ -1,41 +1,31 @@
 # Contract Accounts
 
-Some Beanstalk holders were contract accounts rather than externally owned accounts (EOAs). Because contract accounts do not automatically exist at the same address across different chains, assets belonging to eligible contract accounts are held in the Contract Payback Distributor on Base until they are claimed.
+{% hint style="warning" %}
+**Please wait before trying to claim.** Do not send a receiver designation through the Ethereum messenger listed below. Its Base destination differs from the Contract Payback Distributor, as documented in [PI-15](../../pinto-improvements/pi-15.md). Direct claims on Base have also not been verified. Do not redeploy a Safe or enable account delegation to try to claim.
+{% endhint %}
 
-The Contract Payback Distributor holds all three asset types on behalf of eligible contract accounts: Beanstalk Silo Tokens, Beanstalk Fertilizer, and Beanstalk Pods. Only accounts that were initialized in the Contract Payback Distributor during deployment are eligible to claim.
+Some Beanstalk holders used contract accounts, such as multisig wallets. A contract may have different addresses on Ethereum and Base. The Contract Payback Distributor on Base is designed to hold Beanstalk Silo Tokens, Beanstalk Fertilizer and Beanstalk Pods for eligible contract accounts.
 
-### Claiming Methods
+### Claim Status
 
-There are three ways for a contract account to claim its assets:
+A direct claim requires a claim record for the account in the Base distributor. Having a contract at the same address on Base does not establish eligibility. A cross-chain claim requires the distributor to receive and record a receiver designation. The Ethereum messenger listed here cannot register that designation with the listed distributor.
 
-#### Direct Claim
+Wait for verified claim instructions on this page. This notice applies only to contract-account claims through the distributor.
 
-If the contract account exists at the same address on Base, it can call the Contract Payback Distributor directly to claim all assets to a specified receiver address.
+### Assets Covered
 
-#### Cross-Chain Message
+The distributor is designed to transfer the following assets once per eligible account.
 
-Contract accounts on Ethereum L1 can send a cross-chain message via the L1 Contract Messenger to designate a receiver address on Base. The L1 Contract Messenger verifies that the caller is authorized and forwards the designation to the Contract Payback Distributor on Base via the [Base Superchain bridge](https://docs.base.org/base-chain/network-information/bridges#superbridge). Once the receiver is set, the designated address can call the Contract Payback Distributor to claim the original account's assets.
-
-Safe multisig wallets with version 1.3.0 or later support cross-chain replay and are compatible with this method. Farmers with earlier Safe versions should explore the Direct Claim method by redeploying their Safe at the same address on Base.
-
-#### EIP-7702 Delegation
-
-Accounts that support [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702) code delegation can use it to make their EOA behave as a contract account, allowing them to call the Contract Payback Distributor's Direct Claim function. No special EIP-7702 handling is required in the contract; the delegation simply allows the account to execute the claim transaction.
-
-### What Gets Transferred
-
-When a contract account claims its assets, the Contract Payback Distributor transfers:
-
-* **Beanstalk Silo Tokens** (ERC-20) to the receiver's wallet or [Farm Balance](../../resources/glossary.md#farm-assets);
-* **Beanstalk Fertilizer** (ERC-1155) to the receiver's wallet; and
-* **Beanstalk Pods** in the repayment Field to the receiver's account.
-
-Each account can only claim once. After claiming, the account is marked as completed and cannot claim again.
+* **Beanstalk Silo Tokens** (ERC-20) to the receiver's wallet or [Farm Balance](../../resources/glossary.md#farm-assets)
+* **Beanstalk Fertilizer** (ERC-1155) to the receiver's wallet
+* **Beanstalk Pods** in the repayment Field to the receiver's account
 
 ### Contracts
+
+For reference only. Do not send transactions to these addresses to claim.
 
 | Contract                            | Type           | Address                                                                                                               |
 | ----------------------------------- | -------------- | --------------------------------------------------------------------------------------------------------------------- |
 | Contract Payback Distributor (Base) | Proxy          | [0xbA941Af3292c49b585f4EC5C8164c1dfc893EEdC](https://basescan.org/address/0xbA941Af3292c49b585f4EC5C8164c1dfc893EEdC) |
 | Contract Payback Distributor (Base) | Implementation | [0xED3Ead9D8b6E57f666E60ccf833f3ed1Be2Dd4c0](https://basescan.org/address/0xED3Ead9D8b6E57f666E60ccf833f3ed1Be2Dd4c0) |
-| L1 Contract Messenger (Ethereum)    | —              | [0xD2abd9a7E7F10e3bF4376fb03A07fca729A55b6f](https://etherscan.io/address/0xD2abd9a7E7F10e3bF4376fb03A07fca729A55b6f) |
+| L1 Contract Messenger (unavailable)    | —              | [0xD2abd9a7E7F10e3bF4376fb03A07fca729A55b6f](https://etherscan.io/address/0xD2abd9a7E7F10e3bF4376fb03A07fca729A55b6f) |
